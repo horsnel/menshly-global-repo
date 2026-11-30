@@ -1,24 +1,6 @@
 {
-  "last_updated": "2026-11-28T15:38:05.076414+00:00",
+  "last_updated": "2026-11-30T20:47:57.014436+00:00",
   "topics": [
-    {
-      "topic": "How to start an AI podcast editing and production agency in 2026",
-      "context": "The rise of podcasting has created a need for high-quality editing and production services. AI can help with tasks such as audio editing and transcription, making it possible for solo entrepreneurs to offer these services.",
-      "keywords": [
-        "AI podcast editing",
-        "production",
-        "audio"
-      ],
-      "affiliates": [
-        "Make.com",
-        "Descript",
-        "Loom"
-      ],
-      "opportunity_angle": "How to Start an AI Podcast Editing and Production Agency in 2026 (Generate $15K/Month)",
-      "intelligence_angle": "Record, Edit, and Produce High-Quality Podcasts with AI and Descript",
-      "playbook_angle": "Build, Scale, and Automate AI Podcast Editing and Production with Make.com and Loom",
-      "discovered_at": "2026-05-06T10:13:51.247565+00:00"
-    },
     {
       "topic": "How to build an AI customer onboarding system with ChatGPT in 2026",
       "context": "Effective customer onboarding is crucial for businesses, and AI can help automate and personalize the process. Solo entrepreneurs can offer AI-powered customer onboarding systems to businesses.",
@@ -3480,6 +3462,10 @@
     {
       "topic": "How to start an AI contract writing agency in 2026",
       "used_at": "2026-11-28T15:38:05.076382+00:00"
+    },
+    {
+      "topic": "How to start an AI podcast editing and production agency in 2026",
+      "used_at": "2026-11-30T20:47:57.014406+00:00"
     }
   ]
 }
