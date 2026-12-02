@@ -6,6 +6,7 @@ readTime: "16 MIN"
 excerpt: "Details coming soon. Check back for updates on this section."
 image: "/images/articles/opportunities/how-to-start-an-ai-podcast-editing-and-production-agency-in-2026-generate-15kmon.png"
 heroImage: "/images/heroes/opportunities/how-to-start-an-ai-podcast-editing-and-production-agency-in-2026-generate-15kmon.png"
+relatedGuide: "/intelligence/build-an-ai-podcast-production-service-with-descript-the-complete-step-by-step-g/"
 ---
 
 
