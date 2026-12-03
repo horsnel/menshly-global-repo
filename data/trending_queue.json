@@ -1,24 +1,6 @@
 {
-  "last_updated": "2026-12-02T07:37:25.478293+00:00",
+  "last_updated": "2026-12-03T09:47:49.265054+00:00",
   "topics": [
-    {
-      "topic": "How to build an AI customer onboarding system with ChatGPT in 2026",
-      "context": "Effective customer onboarding is crucial for businesses, and AI can help automate and personalize the process. Solo entrepreneurs can offer AI-powered customer onboarding systems to businesses.",
-      "keywords": [
-        "AI customer onboarding",
-        "ChatGPT",
-        "personalization"
-      ],
-      "affiliates": [
-        "ChatGPT",
-        "Make.com",
-        "Notion"
-      ],
-      "opportunity_angle": "How to Build an AI Customer Onboarding System with ChatGPT in 2026 (Generate $12K/Month)",
-      "intelligence_angle": "Design, Implement, and Optimize AI Customer Onboarding with ChatGPT",
-      "playbook_angle": "Develop, Deploy, and Scale AI Customer Onboarding Solutions with Make.com and Notion",
-      "discovered_at": "2026-05-06T10:13:51.247578+00:00"
-    },
     {
       "topic": "How to start an AI social media management pipeline business in 2026",
       "context": "Social media management is a time-consuming task for businesses, and AI can help automate tasks such as content creation and scheduling. Solo entrepreneurs can offer AI-powered social media management pipelines to businesses.",
@@ -3466,6 +3448,10 @@
     {
       "topic": "How to start an AI podcast editing and production agency in 2026",
       "used_at": "2026-11-30T20:47:57.014406+00:00"
+    },
+    {
+      "topic": "How to build an AI customer onboarding system with ChatGPT in 2026",
+      "used_at": "2026-12-03T09:47:49.265037+00:00"
     }
   ]
 }
