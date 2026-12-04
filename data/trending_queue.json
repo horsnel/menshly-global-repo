@@ -1,24 +1,6 @@
 {
-  "last_updated": "2026-12-04T07:04:26.408908+00:00",
+  "last_updated": "2026-12-04T16:39:29.707426+00:00",
   "topics": [
-    {
-      "topic": "How to start an AI social media management pipeline business in 2026",
-      "context": "Social media management is a time-consuming task for businesses, and AI can help automate tasks such as content creation and scheduling. Solo entrepreneurs can offer AI-powered social media management pipelines to businesses.",
-      "keywords": [
-        "AI social media management",
-        "pipeline",
-        "automation"
-      ],
-      "affiliates": [
-        "Make.com",
-        "Buffer",
-        "Canva"
-      ],
-      "opportunity_angle": "How to Start an AI Social Media Management Pipeline Business in 2026 (Generate $18K/Month)",
-      "intelligence_angle": "Plan, Create, and Schedule AI Social Media Content with Buffer and Canva",
-      "playbook_angle": "Build, Scale, and Automate AI Social Media Management Pipelines with Make.com",
-      "discovered_at": "2026-05-06T10:13:51.247591+00:00"
-    },
     {
       "topic": "How to build an AI lead generation system with Apollo.io in 2026",
       "context": "Lead generation is a crucial task for businesses, and AI can help automate and optimize the process. Solo entrepreneurs can offer AI-powered lead generation systems to businesses using tools like Apollo.io.",
@@ -3452,6 +3434,10 @@
     {
       "topic": "How to build an AI customer onboarding system with ChatGPT in 2026",
       "used_at": "2026-12-03T09:47:49.265037+00:00"
+    },
+    {
+      "topic": "How to start an AI social media management pipeline business in 2026",
+      "used_at": "2026-12-04T16:39:29.707400+00:00"
     }
   ]
 }
