@@ -6,6 +6,7 @@ readTime: "16 MIN"
 excerpt: "Details coming soon. Check back for updates on this section."
 image: "/images/articles/opportunities/how-to-build-an-ai-customer-onboarding-system-with-chatgpt-in-2026-generate-12km.png"
 heroImage: "/images/heroes/opportunities/how-to-build-an-ai-customer-onboarding-system-with-chatgpt-in-2026-generate-12km.png"
+relatedGuide: "/intelligence/build-an-ai-customer-onboarding-service-with-chatgpt-the-complete-step-by-step-g/"
 ---
 
 
