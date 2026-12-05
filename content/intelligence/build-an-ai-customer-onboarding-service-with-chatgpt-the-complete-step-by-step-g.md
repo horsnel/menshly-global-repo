@@ -8,6 +8,7 @@ excerpt: "*Section content pending review.*"
 image: "/images/articles/intelligence/design-implement-and-optimize-ai-customer-onboarding-with-chatgpt.png"
 heroImage: "/images/heroes/intelligence/design-implement-and-optimize-ai-customer-onboarding-with-chatgpt.png"
 relatedOpportunity: "/opportunities/how-to-build-an-ai-customer-onboarding-system-12kmonth/"
+relatedPlaybook: "/playbooks/the-ai-social-media-management-pipeline-playbook-25-steps-to-3mmonth/"
 ---
 
 

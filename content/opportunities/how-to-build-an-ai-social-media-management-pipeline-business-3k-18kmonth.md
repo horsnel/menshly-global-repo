@@ -6,6 +6,7 @@ readTime: "16 MIN"
 excerpt: "Details coming soon. Check back for updates on this section."
 image: "/images/articles/opportunities/how-to-start-an-ai-social-media-management-pipeline-business-in-2026-generate-18.png"
 heroImage: "/images/heroes/opportunities/how-to-start-an-ai-social-media-management-pipeline-business-in-2026-generate-18.png"
+relatedPlaybook: "/playbooks/the-ai-social-media-management-pipeline-playbook-25-steps-to-3mmonth/"
 ---
 
 
