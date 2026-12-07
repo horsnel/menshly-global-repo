@@ -1,24 +1,6 @@
 {
-  "last_updated": "2026-12-05T15:48:08.702274+00:00",
+  "last_updated": "2026-12-07T21:22:43.032783+00:00",
   "topics": [
-    {
-      "topic": "How to build an AI lead generation system with Apollo.io in 2026",
-      "context": "Lead generation is a crucial task for businesses, and AI can help automate and optimize the process. Solo entrepreneurs can offer AI-powered lead generation systems to businesses using tools like Apollo.io.",
-      "keywords": [
-        "AI lead generation",
-        "Apollo.io",
-        "sales"
-      ],
-      "affiliates": [
-        "Apollo.io",
-        "Make.com",
-        "PhantomBuster"
-      ],
-      "opportunity_angle": "How to Build an AI Lead Generation System with Apollo.io in 2026 (Generate $25K/Month)",
-      "intelligence_angle": "Research, Identify, and Engage AI Lead Generation with Apollo.io",
-      "playbook_angle": "Develop, Deploy, and Scale AI Lead Generation Solutions with Make.com and PhantomBuster",
-      "discovered_at": "2026-05-06T10:13:51.247604+00:00"
-    },
     {
       "topic": "How to start an AI bookkeeping automation business in 2026",
       "context": "Bookkeeping is a time-consuming task for businesses, and AI can help automate tasks such as data entry and invoicing. Solo entrepreneurs can offer AI-powered bookkeeping automation services to businesses.",
@@ -3442,6 +3424,10 @@
     {
       "topic": "How to start an AI social media management pipeline business in 2026",
       "used_at": "2026-12-05T15:48:08.702239+00:00"
+    },
+    {
+      "topic": "How to build an AI lead generation system with Apollo.io in 2026",
+      "used_at": "2026-12-07T21:22:43.032759+00:00"
     }
   ]
 }
