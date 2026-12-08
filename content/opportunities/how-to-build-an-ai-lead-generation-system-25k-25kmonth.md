@@ -6,6 +6,7 @@ readTime: "16 MIN"
 excerpt: "Details coming soon. Check back for updates on this section."
 image: "/images/articles/opportunities/how-to-build-an-ai-lead-generation-system-with-apolloio-in-2026-generate-25kmont.png"
 heroImage: "/images/heroes/opportunities/how-to-build-an-ai-lead-generation-system-with-apolloio-in-2026-generate-25kmont.png"
+relatedGuide: "/intelligence/build-an-ai-lead-generation-service-with-apolloio-the-complete-step-by-step-guid/"
 ---
 
 
