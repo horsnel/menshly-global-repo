@@ -1,24 +1,6 @@
 {
-  "last_updated": "2026-12-08T21:48:23.040110+00:00",
+  "last_updated": "2026-12-09T23:03:27.175712+00:00",
   "topics": [
-    {
-      "topic": "How to start an AI bookkeeping automation business in 2026",
-      "context": "Bookkeeping is a time-consuming task for businesses, and AI can help automate tasks such as data entry and invoicing. Solo entrepreneurs can offer AI-powered bookkeeping automation services to businesses.",
-      "keywords": [
-        "AI bookkeeping automation",
-        "accounting",
-        "invoicing"
-      ],
-      "affiliates": [
-        "Make.com",
-        "QuickBooks",
-        "Zapier"
-      ],
-      "opportunity_angle": "How to Start an AI Bookkeeping Automation Business in 2026 (Generate $10K/Month)",
-      "intelligence_angle": "Automate, Reconcile, and Optimize AI Bookkeeping with QuickBooks and Zapier",
-      "playbook_angle": "Build, Scale, and Automate AI Bookkeeping Automation with Make.com",
-      "discovered_at": "2026-05-06T10:13:51.247635+00:00"
-    },
     {
       "topic": "How to build an AI customer support automation system with ChatGPT in 2026",
       "context": "Customer support is a crucial task for businesses, and AI can help automate and personalize the process. Solo entrepreneurs can offer AI-powered customer support automation systems to businesses using ChatGPT.",
@@ -3428,6 +3410,10 @@
     {
       "topic": "How to build an AI lead generation system with Apollo.io in 2026",
       "used_at": "2026-12-07T21:22:43.032759+00:00"
+    },
+    {
+      "topic": "How to start an AI bookkeeping automation business in 2026",
+      "used_at": "2026-12-09T23:03:27.175688+00:00"
     }
   ]
 }
