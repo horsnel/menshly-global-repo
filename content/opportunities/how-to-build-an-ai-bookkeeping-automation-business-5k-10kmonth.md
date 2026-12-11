@@ -6,6 +6,7 @@ readTime: "16 MIN"
 excerpt: "Details coming soon. Check back for updates on this section."
 image: "/images/articles/opportunities/how-to-start-an-ai-bookkeeping-automation-business-in-2026-generate-10kmonth.png"
 heroImage: "/images/heroes/opportunities/how-to-start-an-ai-bookkeeping-automation-business-in-2026-generate-10kmonth.png"
+relatedGuide: "/intelligence/build-an-ai-bookkeeping-service-with-quickbooks-the-complete-step-by-step-guide/"
 ---
 
 
