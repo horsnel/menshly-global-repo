@@ -8,6 +8,7 @@ excerpt: "Prepare these accounts and access permissions before building the work
 image: "/images/articles/intelligence/automate-reconcile-and-optimize-ai-bookkeeping-with-quickbooks-and-zapier.png"
 heroImage: "/images/heroes/intelligence/automate-reconcile-and-optimize-ai-bookkeeping-with-quickbooks-and-zapier.png"
 relatedOpportunity: "/opportunities/how-to-build-an-ai-bookkeeping-automation-business-5k-10kmonth/"
+relatedPlaybook: "/playbooks/the-ai-customer-support-automation-playbook-25-steps-to-35mmonth/"
 ---
 
 

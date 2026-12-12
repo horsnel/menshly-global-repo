@@ -6,6 +6,7 @@ readTime: "16 MIN"
 excerpt: "Details coming soon. Check back for updates on this section."
 image: "/images/articles/opportunities/how-to-build-an-ai-customer-support-automation-system-with-chatgpt-in-2026-gener.png"
 heroImage: "/images/heroes/opportunities/how-to-build-an-ai-customer-support-automation-system-with-chatgpt-in-2026-gener.png"
+relatedPlaybook: "/playbooks/the-ai-customer-support-automation-playbook-25-steps-to-35mmonth/"
 ---
 
 
