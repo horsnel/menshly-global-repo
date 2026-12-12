@@ -1,24 +1,6 @@
 {
-  "last_updated": "2026-12-11T03:05:38.024228+00:00",
+  "last_updated": "2026-12-12T01:08:57.282779+00:00",
   "topics": [
-    {
-      "topic": "How to build an AI customer support automation system with ChatGPT in 2026",
-      "context": "Customer support is a crucial task for businesses, and AI can help automate and personalize the process. Solo entrepreneurs can offer AI-powered customer support automation systems to businesses using ChatGPT.",
-      "keywords": [
-        "AI customer support automation",
-        "ChatGPT",
-        "personalization"
-      ],
-      "affiliates": [
-        "ChatGPT",
-        "Make.com",
-        "Notion"
-      ],
-      "opportunity_angle": "How to Build an AI Customer Support Automation System with ChatGPT in 2026 (Generate $15K/Month)",
-      "intelligence_angle": "Design, Implement, and Optimize AI Customer Support with ChatGPT",
-      "playbook_angle": "Develop, Deploy, and Scale AI Customer Support Solutions with Make.com and Notion",
-      "discovered_at": "2026-05-06T10:13:51.247651+00:00"
-    },
     {
       "topic": "How to start an AI translation and localization service in 2026",
       "context": "As businesses expand globally, they need high-quality translation and localization services. AI can help automate tasks such as translation and localization, making it possible for solo entrepreneurs to offer these services.",
@@ -3414,6 +3396,10 @@
     {
       "topic": "How to start an AI bookkeeping automation business in 2026",
       "used_at": "2026-12-09T23:03:27.175688+00:00"
+    },
+    {
+      "topic": "How to build an AI customer support automation system with ChatGPT in 2026",
+      "used_at": "2026-12-12T01:08:57.282742+00:00"
     }
   ]
 }
