@@ -1,24 +1,6 @@
 {
-  "last_updated": "2026-12-12T22:08:42.800644+00:00",
+  "last_updated": "2026-12-15T04:26:47.522500+00:00",
   "topics": [
-    {
-      "topic": "How to start an AI translation and localization service in 2026",
-      "context": "As businesses expand globally, they need high-quality translation and localization services. AI can help automate tasks such as translation and localization, making it possible for solo entrepreneurs to offer these services.",
-      "keywords": [
-        "AI translation",
-        "localization",
-        "globalization"
-      ],
-      "affiliates": [
-        "Make.com",
-        "Google Translate",
-        "Loom"
-      ],
-      "opportunity_angle": "How to Start an AI Translation and Localization Service in 2026 (Generate $12K/Month)",
-      "intelligence_angle": "Translate, Localize, and Optimize AI Content with Google Translate",
-      "playbook_angle": "Build, Scale, and Automate AI Translation and Localization with Make.com and Loom",
-      "discovered_at": "2026-05-06T10:13:51.247665+00:00"
-    },
     {
       "topic": "How to build an AI HR and recruitment automation system in 2026",
       "context": "HR and recruitment are time-consuming tasks for businesses, and AI can help automate tasks such as resume screening and interview scheduling. Solo entrepreneurs can offer AI-powered HR and recruitment automation systems to businesses.",
@@ -3404,6 +3386,10 @@
     {
       "topic": "How to build an AI customer support automation system with ChatGPT in 2026",
       "used_at": "2026-12-12T22:08:42.800605+00:00"
+    },
+    {
+      "topic": "How to start an AI translation and localization service in 2026",
+      "used_at": "2026-12-15T04:26:47.522438+00:00"
     }
   ]
 }
