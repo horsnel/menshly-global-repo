@@ -6,6 +6,7 @@ readTime: "16 MIN"
 excerpt: "Details coming soon. Check back for updates on this section."
 image: "/images/articles/opportunities/how-to-start-an-ai-translation-and-localization-service-in-2026-generate-12kmont.png"
 heroImage: "/images/heroes/opportunities/how-to-start-an-ai-translation-and-localization-service-in-2026-generate-12kmont.png"
+relatedGuide: "/intelligence/build-an-translate-localize-and-optimize-ai-content-with-google-translate-with-c/"
 ---
 
 
