@@ -6,6 +6,7 @@ readTime: "16 MIN"
 excerpt: "Details coming soon. Check back for updates on this section."
 image: "/images/articles/opportunities/how-to-build-an-ai-hr-and-recruitment-automation-system-in-2026-generate-20kmont.png"
 heroImage: "/images/heroes/opportunities/how-to-build-an-ai-hr-and-recruitment-automation-system-in-2026-generate-20kmont.png"
+relatedGuide: "/intelligence/build-an-automate-optimize-and-personalize-ai-hr-and-recruitment-with-greenhouse/"
 ---
 
 
