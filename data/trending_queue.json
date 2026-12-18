@@ -1,24 +1,6 @@
 {
-  "last_updated": "2026-12-17T16:19:37.198165+00:00",
+  "last_updated": "2026-12-18T14:40:45.887646+00:00",
   "topics": [
-    {
-      "topic": "How to start an AI email marketing automation agency in 2026",
-      "context": "Email marketing is a crucial task for businesses, and AI can help automate and optimize the process. Solo entrepreneurs can offer AI-powered email marketing automation services to businesses using tools like Klaviyo and ActiveCampaign.",
-      "keywords": [
-        "AI email marketing automation",
-        "Klaviyo",
-        "ActiveCampaign"
-      ],
-      "affiliates": [
-        "Klaviyo",
-        "ActiveCampaign",
-        "Make.com"
-      ],
-      "opportunity_angle": "How to Start an AI Email Marketing Automation Agency in 2026 (Generate $25K/Month)",
-      "intelligence_angle": "Create, Send, and Optimize AI Email Marketing Campaigns with Klaviyo and ActiveCampaign",
-      "playbook_angle": "Build, Scale, and Automate AI Email Marketing Automation with Make.com",
-      "discovered_at": "2026-05-06T10:13:51.247692+00:00"
-    },
     {
       "topic": "How to build an AI video editing and production agency in 2026",
       "context": "High-quality video content is in high demand, and AI can help automate tasks such as video editing and production. Solo entrepreneurs can offer AI-powered video editing and production services to businesses.",
@@ -3376,6 +3358,10 @@
     {
       "topic": "How to build an AI HR and recruitment automation system in 2026",
       "used_at": "2026-12-16T18:39:28.925549+00:00"
+    },
+    {
+      "topic": "How to start an AI email marketing automation agency in 2026",
+      "used_at": "2026-12-18T14:40:45.887628+00:00"
     }
   ]
 }
