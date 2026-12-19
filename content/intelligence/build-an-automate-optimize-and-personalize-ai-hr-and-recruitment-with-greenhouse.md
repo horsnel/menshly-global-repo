@@ -8,6 +8,7 @@ excerpt: "*Section content pending review.*"
 image: "/images/articles/intelligence/automate-optimize-and-personalize-ai-hr-and-recruitment-with-greenhouse-and-zapi.png"
 heroImage: "/images/heroes/intelligence/automate-optimize-and-personalize-ai-hr-and-recruitment-with-greenhouse-and-zapi.png"
 relatedOpportunity: "/opportunities/how-to-build-an-how-to-build-an-ai-hr-and-recruitment-automation-system-in-2026-/"
+relatedPlaybook: "/playbooks/time-to-complete/"
 ---
 
 
