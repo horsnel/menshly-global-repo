@@ -6,6 +6,7 @@ readTime: "16 MIN"
 excerpt: "Details coming soon. Check back for updates on this section."
 image: "/images/articles/opportunities/how-to-build-an-ai-video-editing-and-production-agency-in-2026-generate-20kmonth.png"
 heroImage: "/images/heroes/opportunities/how-to-build-an-ai-video-editing-and-production-agency-in-2026-generate-20kmonth.png"
+relatedGuide: "/intelligence/build-an-edit-produce-and-optimize-ai-video-content-with-descript-and-loom-with-/"
 ---
 
 
