@@ -1,24 +1,6 @@
 {
-  "last_updated": "2026-12-22T17:26:04.765618+00:00",
+  "last_updated": "2026-12-23T15:30:28.096262+00:00",
   "topics": [
-    {
-      "topic": "How to build an AI image generation agency in 2026",
-      "context": "High-quality images are in high demand, and AI can help automate tasks such as image generation. Solo entrepreneurs can offer AI-powered image generation services to businesses using tools like Midjourney.",
-      "keywords": [
-        "AI image generation",
-        "Midjourney",
-        "content creation"
-      ],
-      "affiliates": [
-        "Midjourney",
-        "Make.com",
-        "Canva"
-      ],
-      "opportunity_angle": "How to Build an AI Image Generation Agency in 2026 (Generate $18K/Month)",
-      "intelligence_angle": "Generate, Edit, and Optimize AI Images with Midjourney and Canva",
-      "playbook_angle": "Develop, Deploy, and Scale AI Image Generation Solutions with Make.com",
-      "discovered_at": "2026-05-06T10:13:51.247729+00:00"
-    },
     {
       "topic": "How to start an AI SEO agency in 2026",
       "context": "SEO is a crucial task for businesses, and AI can help automate and optimize the process. Solo entrepreneurs can offer AI-powered SEO services to businesses using tools like Semrush.",
@@ -3352,6 +3334,10 @@
     {
       "topic": "How to build an AI video editing and production agency in 2026",
       "used_at": "2026-12-21T17:33:17.384853+00:00"
+    },
+    {
+      "topic": "How to build an AI image generation agency in 2026",
+      "used_at": "2026-12-23T15:30:28.096246+00:00"
     }
   ]
 }
