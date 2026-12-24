@@ -6,6 +6,7 @@ readTime: "16 MIN"
 excerpt: "Details coming soon. Check back for updates on this section."
 image: "/images/articles/opportunities/how-to-build-an-ai-image-generation-agency-in-2026-generate-18kmonth.png"
 heroImage: "/images/heroes/opportunities/how-to-build-an-ai-image-generation-agency-in-2026-generate-18kmonth.png"
+relatedGuide: "/intelligence/build-an-ai-image-generation-and-editing-service-with-midjourney-and-canva-the-c/"
 ---
 
 
