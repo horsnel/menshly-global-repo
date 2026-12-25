@@ -1,24 +1,6 @@
 {
-  "last_updated": "2026-12-24T17:04:46.151875+00:00",
+  "last_updated": "2026-12-25T15:28:21.549540+00:00",
   "topics": [
-    {
-      "topic": "How to start an AI SEO agency in 2026",
-      "context": "SEO is a crucial task for businesses, and AI can help automate and optimize the process. Solo entrepreneurs can offer AI-powered SEO services to businesses using tools like Semrush.",
-      "keywords": [
-        "AI SEO",
-        "Semrush",
-        "digital marketing"
-      ],
-      "affiliates": [
-        "Semrush",
-        "Make.com",
-        "Ahrefs"
-      ],
-      "opportunity_angle": "How to Start an AI SEO Agency in 2026 (Generate $25K/Month)",
-      "intelligence_angle": "Analyze, Optimize, and Rank AI SEO with Semrush and Ahrefs",
-      "playbook_angle": "Build, Scale, and Automate AI SEO with Make.com",
-      "discovered_at": "2026-05-06T10:13:51.247742+00:00"
-    },
     {
       "topic": "How to build an AI data analysis service in 2026",
       "context": "Data analysis is a crucial task for businesses, and AI can help automate and optimize the process. Solo entrepreneurs can offer AI-powered data analysis services to businesses using tools like ChatGPT.",
@@ -3338,6 +3320,10 @@
     {
       "topic": "How to build an AI image generation agency in 2026",
       "used_at": "2026-12-23T15:30:28.096246+00:00"
+    },
+    {
+      "topic": "How to start an AI SEO agency in 2026",
+      "used_at": "2026-12-25T15:28:21.549503+00:00"
     }
   ]
 }
