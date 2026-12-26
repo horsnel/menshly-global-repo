@@ -8,6 +8,7 @@ excerpt: "*Section content pending review.*"
 image: "/images/articles/intelligence/generate-edit-and-optimize-ai-images-with-midjourney-and-canva.png"
 heroImage: "/images/heroes/intelligence/generate-edit-and-optimize-ai-images-with-midjourney-and-canva.png"
 relatedOpportunity: "/opportunities/how-to-build-an-ai-image-generation-agency-3k-20kmonth/"
+relatedPlaybook: "/playbooks/the-ai-seo-agency-playbook-25-steps-to-35kmonth/"
 ---
 
 
