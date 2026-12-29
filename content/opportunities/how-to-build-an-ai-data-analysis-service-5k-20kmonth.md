@@ -6,6 +6,7 @@ readTime: "16 MIN"
 excerpt: "Details coming soon. Check back for updates on this section."
 image: "/images/articles/opportunities/how-to-build-an-ai-data-analysis-service-in-2026-generate-20kmonth.png"
 heroImage: "/images/heroes/opportunities/how-to-build-an-ai-data-analysis-service-in-2026-generate-20kmonth.png"
+relatedGuide: "/intelligence/build-an-ai-data-analysis-and-visualization-tool-with-chatgpt-the-complete-step-/"
 ---
 
 
