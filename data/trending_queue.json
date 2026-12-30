@@ -1,24 +1,6 @@
 {
-  "last_updated": "2026-12-29T17:45:57.770375+00:00",
+  "last_updated": "2026-12-30T15:46:32.972366+00:00",
   "topics": [
-    {
-      "topic": "How to start an AI course creation business in 2026",
-      "context": "Online courses are in high demand, and AI can help automate tasks such as course creation and production. Solo entrepreneurs can offer AI-powered course creation services to businesses using tools like ChatGPT.",
-      "keywords": [
-        "AI course creation",
-        "ChatGPT",
-        "education"
-      ],
-      "affiliates": [
-        "ChatGPT",
-        "Make.com",
-        "Notion"
-      ],
-      "opportunity_angle": "How to Start an AI Course Creation Business in 2026 (Generate $25K/Month)",
-      "intelligence_angle": "Create, Produce, and Optimize AI Courses with ChatGPT",
-      "playbook_angle": "Build, Scale, and Automate AI Course Creation with Make.com and Notion",
-      "discovered_at": "2026-05-06T10:13:51.247769+00:00"
-    },
     {
       "topic": "How to build an AI social media management agency in 2026",
       "context": "Social media management is a crucial task for businesses, and AI can help automate and optimize the process. Solo entrepreneurs can offer AI-powered social media management services to businesses using tools like Buffer and Canva.",
@@ -3314,6 +3296,10 @@
     {
       "topic": "How to build an AI data analysis service in 2026",
       "used_at": "2026-12-28T18:31:11.479963+00:00"
+    },
+    {
+      "topic": "How to start an AI course creation business in 2026",
+      "used_at": "2026-12-30T15:46:32.972346+00:00"
     }
   ]
 }
