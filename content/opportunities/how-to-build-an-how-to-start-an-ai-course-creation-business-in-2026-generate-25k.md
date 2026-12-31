@@ -6,6 +6,7 @@ readTime: "16 MIN"
 excerpt: "Details coming soon. Check back for updates on this section."
 image: "/images/articles/opportunities/how-to-start-an-ai-course-creation-business-in-2026-generate-25kmonth.png"
 heroImage: "/images/heroes/opportunities/how-to-start-an-ai-course-creation-business-in-2026-generate-25kmonth.png"
+relatedGuide: "/intelligence/build-an-ai-course-creation-system-with-chatgpt-the-complete-step-by-step-guide/"
 ---
 
 
