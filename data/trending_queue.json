@@ -1,24 +1,6 @@
 {
-  "last_updated": "2026-12-31T17:44:29.506438+00:00",
+  "last_updated": "2027-01-01T16:23:57.629985+00:00",
   "topics": [
-    {
-      "topic": "How to build an AI social media management agency in 2026",
-      "context": "Social media management is a crucial task for businesses, and AI can help automate and optimize the process. Solo entrepreneurs can offer AI-powered social media management services to businesses using tools like Buffer and Canva.",
-      "keywords": [
-        "AI social media management",
-        "Buffer",
-        "Canva"
-      ],
-      "affiliates": [
-        "Buffer",
-        "Canva",
-        "Make.com"
-      ],
-      "opportunity_angle": "How to Build an AI Social Media Management Agency in 2026 (Generate $20K/Month)",
-      "intelligence_angle": "Plan, Create, and Schedule AI Social Media Content with Buffer and Canva",
-      "playbook_angle": "Develop, Deploy, and Scale AI Social Media Management Solutions with Make.com",
-      "discovered_at": "2026-05-06T10:13:51.247783+00:00"
-    },
     {
       "topic": "How to start an AI lead generation business in 2026",
       "context": "Lead generation is a crucial task for businesses, and AI can help automate and optimize the process. Solo entrepreneurs can offer AI-powered lead generation services to businesses using tools like Apollo.io and PhantomBuster.",
@@ -3300,6 +3282,10 @@
     {
       "topic": "How to start an AI course creation business in 2026",
       "used_at": "2026-12-30T15:46:32.972346+00:00"
+    },
+    {
+      "topic": "How to build an AI social media management agency in 2026",
+      "used_at": "2027-01-01T16:23:57.629954+00:00"
     }
   ]
 }
