@@ -6,6 +6,7 @@ readTime: "16 MIN"
 excerpt: "Details coming soon. Check back for updates on this section."
 image: "/images/articles/opportunities/how-to-build-an-ai-social-media-management-agency-in-2026-generate-20kmonth.png"
 heroImage: "/images/heroes/opportunities/how-to-build-an-ai-social-media-management-agency-in-2026-generate-20kmonth.png"
+relatedPlaybook: "/playbooks/the-ai-social-media-management-playbook-25-procedures-to-25kmonth/"
 ---
 
 

@@ -8,6 +8,7 @@ excerpt: "*Section content pending review.*"
 image: "/images/articles/intelligence/create-produce-and-optimize-ai-courses-with-chatgpt.png"
 heroImage: "/images/heroes/intelligence/create-produce-and-optimize-ai-courses-with-chatgpt.png"
 relatedOpportunity: "/opportunities/how-to-build-an-how-to-start-an-ai-course-creation-business-in-2026-generate-25k/"
+relatedPlaybook: "/playbooks/the-ai-social-media-management-playbook-25-procedures-to-25kmonth/"
 ---
 
 
